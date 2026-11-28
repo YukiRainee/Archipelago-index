@@ -1531,11 +1531,6 @@
    "stability": "Stable",
    "ai_disclosure": "Consulted"
   },
-  "henry": {
-   "game": "The Henry Stickmin Collection",
-   "stability": "Unstable",
-   "ai_disclosure": "Unknown"
-  },
   "heretic": {
    "game": "Heretic",
    "stability": "Stable",
@@ -1567,8 +1562,7 @@
    "stability": "Unstable",
    "pr_status": "Not PRing",
    "after_dark": true,
-   "ai_disclosure": "Unknown",
-   "notes": "Has deathlink."
+   "ai_disclosure": "Unknown"
   },
   "hk": {
    "game": "Hollow Knight",
@@ -2117,12 +2111,12 @@
   "metrocubevania": {
    "game": "MetroCUBEvania",
    "stability": "Stable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "Consulted"
   },
   "metroidfusion": {
    "game": "Metroid Fusion",
    "stability": "Stable",
-   "ai_disclosure": "Unknown",
+   "ai_disclosure": "None",
    "notes": "Potential logic issues with Open Sectors and randomized sector connections, but very stable otherwise"
   },
   "metroidprime": {
@@ -2309,7 +2303,7 @@
   "mmx4": {
    "game": "Mega Man X4",
    "stability": "Stable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "Minimal"
   },
   "mmzero3": {
    "game": "Mega Man Zero 3",
@@ -2362,7 +2356,7 @@
    "game": "Muse Dash",
    "stability": "Stable",
    "pr_status": "Core",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "None"
   },
   "mzm": {
    "game": "Metroid: Zero Mission",
@@ -2394,8 +2388,8 @@
   },
   "nicktoons_bfvi": {
    "game": "Nicktoons: Battle for Volcano Island",
-   "stability": "Stable",
-   "ai_disclosure": "Unknown"
+   "stability": "Unstable",
+   "ai_disclosure": "Extensive"
   },
   "nine_sols": {
    "game": "Nine Sols",
@@ -2588,8 +2582,7 @@
   "papermario": {
    "game": "Paper Mario 64",
    "stability": "Stable",
-   "ai_disclosure": "Unknown",
-   "notes": "Playable alpha v0.4.4, very stable with an assortment of randomization options."
+   "ai_disclosure": "None"
   },
   "paquerette_down_the_bunburrows": {
    "game": "Paquerette Down the Bunburrows",
@@ -2611,7 +2604,7 @@
   "peak": {
    "game": "PEAK",
    "stability": "Stable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "Minimal"
   },
   "peaks_of_yore": {
    "game": "Peaks of Yore",
@@ -2792,7 +2785,7 @@
   "pokemon_snap": {
    "game": "Pokémon Snap",
    "stability": "Unstable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "Minimal"
   },
   "pokemon_stadium": {
    "game": "Pokémon Stadium",
@@ -2847,7 +2840,7 @@
    "game": "Psychonauts",
    "stability": "Stable",
    "pr_status": "In Review",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "Consulted"
   },
   "pvzr": {
    "game": "Plants vs. Zombies: GOTY",
@@ -3283,11 +3276,6 @@
    "stability": "Unstable",
    "ai_disclosure": "Unknown",
    "notes": "Implementation rewrite is being tested, may contain bugs"
-  },
-  "smash64": {
-   "game": "Super Smash Bros. (N64)",
-   "stability": "Unstable",
-   "ai_disclosure": "Extensive"
   },
   "smrpg": {
    "game": "Super Mario RPG",
@@ -3830,6 +3818,11 @@
    "stability": "Unstable",
    "ai_disclosure": "Minimal"
   },
+  "twiddlygems": {
+   "game": "Twiddly Gems",
+   "stability": "Unstable",
+   "ai_disclosure": "Extensive"
+  },
   "twistycube": {
    "game": "Twisty Cube",
    "stability": "Stable",
@@ -3839,7 +3832,7 @@
    "game": "The Legend of Zelda: The Wind Waker",
    "stability": "Stable",
    "pr_status": "Core",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "Minimal"
   },
   "tww3": {
    "game": "Total War: Warhammer III",
