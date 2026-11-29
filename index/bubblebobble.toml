@@ -5,3 +5,4 @@ default_url = "https://github.com/sensokaeru/bubblebobbleAP/releases/download/v{
 [versions]
 "1.2.2" = {}
 "1.2.3" = {}
+"1.2.4" = {}
