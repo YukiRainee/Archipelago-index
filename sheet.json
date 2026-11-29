@@ -50,6 +50,12 @@
    "after_dark": true,
    "ai_disclosure": "Unknown"
   },
+  "TF04": {
+   "game": "Transformers (2004)",
+   "stability": "Unstable",
+   "ai_disclosure": "Consulted",
+   "notes": "Uses a game rebuilder and PCSX2, both of which are explained (and rebuilder linked) in the Github."
+  },
   "TerraNil": {
    "game": "Terra Nil",
    "stability": "Unstable",
