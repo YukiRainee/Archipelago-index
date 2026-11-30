@@ -11,6 +11,7 @@ disabled = true
 "1.50.0" = {min_ap_version = "0.6.8", url = "https://github.com/Heinki/Mental-Omega-Randomizer/releases/download/V1.50/mental_omega.apworld"}
 "1.51.0" = {min_ap_version = "0.6.8", url = "https://github.com/Heinki/Mental-Omega-Randomizer/releases/download/V1.51/mental_omega.apworld"}
 "1.52.0" = {min_ap_version = "0.6.8", url = "https://github.com/Heinki/Mental-Omega-Randomizer/releases/download/V1.52/mental_omega.apworld"}
+"1.53.0" = {min_ap_version = "0.6.8", url = "https://github.com/Heinki/Mental-Omega-Randomizer/releases/download/V1.53/mental_omega.apworld"}
 
 [base.">=0.6.8"]
 disabled = false
