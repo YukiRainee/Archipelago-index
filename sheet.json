@@ -50,6 +50,11 @@
    "after_dark": true,
    "ai_disclosure": "Unknown"
   },
+  "SonicGenerations": {
+   "game": "Sonic Generations",
+   "stability": "Unstable",
+   "ai_disclosure": "None"
+  },
   "TF04": {
    "game": "Transformers (2004)",
    "stability": "Unstable",
@@ -270,7 +275,7 @@
   "aus": {
    "game": "An Untitled Story",
    "stability": "Stable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "None"
   },
   "autopelago": {
    "game": "Autopelago",
@@ -316,7 +321,7 @@
    "stability": "Unstable",
    "pr_status": "Not PRing",
    "after_dark": true,
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "Minimal"
   },
   "beat_saber": {
    "game": "Beat Saber",
@@ -1461,7 +1466,7 @@
   "grim_dawn": {
    "game": "Grim Dawn",
    "stability": "Stable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "Consulted"
   },
   "grinch": {
    "game": "The Grinch",
@@ -1980,8 +1985,8 @@
   },
   "manicminers": {
    "game": "LEGO Rock Raiders/Manic Miners",
-   "stability": "Unstable",
-   "ai_disclosure": "None"
+   "stability": "Stable",
+   "ai_disclosure": "Consulted"
   },
   "manual_pizzatower_steph": {
    "game": "Pizza Tower",
@@ -2917,7 +2922,7 @@
   "rayman2": {
    "game": "Rayman 2: The Great Escape",
    "stability": "Stable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "Consulted"
   },
   "refunct": {
    "game": "Refunct",
@@ -2954,7 +2959,7 @@
   "reventure": {
    "game": "Reventure",
    "stability": "Stable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "Moderate"
   },
   "rhythm_doctor": {
    "game": "Rhythm Doctor",
@@ -3015,7 +3020,7 @@
   "rotn": {
    "game": "Rift of the Necrodancer",
    "stability": "Stable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "None"
   },
   "rummy": {
    "game": "AP Rummy",
@@ -3088,7 +3093,7 @@
    "game": "Starcraft 2",
    "stability": "Stable",
    "pr_status": "Core",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "None"
   },
   "scooby_doo_unmasked": {
    "game": "Scooby-Doo! Unmasked",
@@ -3145,7 +3150,7 @@
   "sgtpuzzles": {
    "game": "Simon Tatham's Portable Puzzle Collection",
    "stability": "Stable",
-   "ai_disclosure": "Unknown",
+   "ai_disclosure": "Consulted",
    "notes": "Some customization options are still being added, but it's stable and feature-complete as far as checks go."
   },
   "shadow_generations": {
@@ -3173,8 +3178,7 @@
    "game": "shapez",
    "stability": "Stable",
    "pr_status": "Core",
-   "ai_disclosure": "Unknown",
-   "notes": "QoL Masterlist (note)"
+   "ai_disclosure": "None"
   },
   "shapez_2": {
    "game": "shapez 2",
@@ -3203,7 +3207,7 @@
    "game": "A Short Hike",
    "stability": "Stable",
    "pr_status": "Core",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "Minimal"
   },
   "signalis": {
    "game": "Signalis",
@@ -3252,7 +3256,7 @@
   "sly2": {
    "game": "Sly 2: Band of Thieves",
    "stability": "Stable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "Minimal"
   },
   "sly3": {
    "game": "Sly 3: Honor Among Thieves",
@@ -3364,7 +3368,7 @@
   "sonic_rush": {
    "game": "Sonic Rush",
    "stability": "Stable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "None"
   },
   "sonicriders": {
    "game": "Sonic Riders",
@@ -3375,7 +3379,7 @@
   "sotm": {
    "game": "Sentinels of the Multiverse",
    "stability": "Stable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "None"
   },
   "sotn": {
    "game": "Castlevania: Symphony of the Night",
@@ -3386,7 +3390,7 @@
   "soulblazer": {
    "game": "SoulBlazer",
    "stability": "Stable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "None"
   },
   "spark3": {
    "game": "Spark the Electric Jester 3",
@@ -3401,7 +3405,7 @@
   "spelunky2": {
    "game": "Spelunky 2",
    "stability": "Stable",
-   "ai_disclosure": "Unknown",
+   "ai_disclosure": "Consulted",
    "notes": "Has some mod-side issues regarding reconnection\nRequires Archipelago 0.6.6 or higher"
   },
   "spinball": {
@@ -3557,7 +3561,7 @@
   "superjunkoid": {
    "game": "Super Junkoid",
    "stability": "Stable",
-   "ai_disclosure": "Unknown",
+   "ai_disclosure": "None",
    "notes": "Hack of Super Metroid. Refer to the Super Metroid setup."
   },
   "supermarket_simulator": {
@@ -3645,7 +3649,7 @@
    "game": "Touhou Koumakyou ~ the Embodiment of Scarlet Devil",
    "stability": "Stable",
    "pr_status": "Not PRing",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "None"
   },
   "th07": {
    "game": "Touhou Youyoumu ~ Perfect Cherry Blossom",
@@ -3979,7 +3983,7 @@
   "voltorb_flip": {
    "game": "Voltorb Flip (from Pokémon HG & SS)",
    "stability": "Stable",
-   "ai_disclosure": "Unknown",
+   "ai_disclosure": "None",
    "notes": "Very silly little thing, only a handful of checks and all items are filler"
   },
   "votv": {
@@ -4019,7 +4023,7 @@
    "game": "Wargroove 2",
    "stability": "Stable",
    "pr_status": "In Review",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "None"
   },
   "wario_ware_inc": {
    "game": "WarioWare, Inc. - Mega Microgame$!",
@@ -4196,7 +4200,7 @@
   "ys_8": {
    "game": "YS VIII: Lacrimosa of Dana",
    "stability": "Stable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "Extensive"
   },
   "ys_origin": {
    "game": "Ys Origin",
