@@ -1463,6 +1463,12 @@
    "stability": "Unstable",
    "ai_disclosure": "Unknown"
   },
+  "gravity_circuit": {
+   "game": "Gravity Circuit (MuratDev's Implementation)",
+   "stability": "Unstable",
+   "pr_status": "Not PRing",
+   "ai_disclosure": "Consulted"
+  },
   "grim_dawn": {
    "game": "Grim Dawn",
    "stability": "Stable",
@@ -1716,7 +1722,7 @@
   },
   "jakii": {
    "game": "Jak II",
-   "stability": "Unstable",
+   "stability": "Stable",
    "ai_disclosure": "None"
   },
   "jet_island": {
@@ -2334,7 +2340,7 @@
   "momodoramoonlitfarewell": {
    "game": "Momodora: Moonlit Farewell",
    "stability": "Stable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "Consulted"
   },
   "monster_sanctuary": {
    "game": "Monster Sanctuary",
@@ -4088,7 +4094,7 @@
    "game": "Wario Land 4",
    "stability": "Stable",
    "pr_status": "In Review",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "None"
   },
   "wordipelago": {
    "game": "Wordipelago",
