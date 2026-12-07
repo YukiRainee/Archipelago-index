@@ -6,3 +6,4 @@ default_url = "https://github.com/TylerJG92/WOLAP/releases/download/v{{version}}
 "0.3.5-alpha" = {}
 "0.3.6-alpha" = {}
 "1.0.0" = {}
+"1.0.1" = {}
