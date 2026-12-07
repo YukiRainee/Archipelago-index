@@ -5,3 +5,4 @@ default_url = "https://github.com/PhoenixAki/PhoenixAP/releases/download/AHT-v{{
 [versions]
 "2.2.2" = {}
 "2.3.0" = {}
+"2.3.1" = {}

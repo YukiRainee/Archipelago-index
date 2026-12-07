@@ -2351,7 +2351,8 @@
   "moonlighter": {
    "game": "Moonlighter",
    "stability": "Unstable",
-   "ai_disclosure": "None"
+   "ai_disclosure": "None",
+   "notes": "Only works on the Steam (1.15.8) version of the game"
   },
   "mpadv": {
    "game": "Mario Party Advance",
@@ -4049,7 +4050,7 @@
   "webfishing": {
    "game": "WEBFISHING",
    "stability": "Unstable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "None"
   },
   "westofloathing": {
    "game": "West of Loathing",
