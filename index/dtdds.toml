@@ -4,3 +4,4 @@ default_url = "https://github.com/TheOmnipresence/DoorSalesman/releases/download
 
 [versions]
 "0.0.3" = {}
+"0.0.4" = {}
