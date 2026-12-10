@@ -4,3 +4,4 @@ default_url = "https://github.com/dmwever/Ageipelago/releases/download/v{{versio
 
 [versions]
 "0.2.3" = {}
+"0.3.0" = {}
