@@ -188,7 +188,7 @@
   "ape_escape_3": {
    "game": "Ape Escape 3",
    "stability": "Stable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "Consulted"
   },
   "apeescape": {
    "game": "Ape Escape",
@@ -986,7 +986,7 @@
    "ai_disclosure": "None"
   },
   "dmc3": {
-   "game": "Devil May Cry 3 (Special Edition)",
+   "game": "Devil May Cry 3",
    "stability": "Unstable",
    "ai_disclosure": "None"
   },
@@ -1279,11 +1279,6 @@
    "stability": "Stable",
    "pr_status": "In Review",
    "ai_disclosure": "Unknown"
-  },
-  "ff7": {
-   "game": "Final Fantasy VII",
-   "stability": "Unstable",
-   "ai_disclosure": "None"
   },
   "ffcc": {
    "game": "Final Fantasy: Crystal Chronicles",
@@ -2363,7 +2358,7 @@
   "msr": {
    "game": "Metroid: Samus Returns",
    "stability": "Unstable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "None"
   },
   "muck": {
    "game": "Muck",
@@ -2775,7 +2770,7 @@
    "ai_disclosure": "None"
   },
   "pokemon_hgss": {
-   "game": "Pokémon HeartGold & SoulSilver (TrueBlue)",
+   "game": "Pokémon HeartGold & SoulSilver",
    "stability": "Stable",
    "ai_disclosure": "None"
   },
@@ -3894,7 +3889,7 @@
    "game": "ULTRAKILL",
    "stability": "Stable",
    "pr_status": "Not PRing",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "None"
   },
   "undertale": {
    "game": "Undertale",
