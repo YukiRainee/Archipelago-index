@@ -2174,6 +2174,7 @@
   "mindustry": {
    "game": "Mindustry",
    "stability": "Unstable",
+   "pr_status": "Not PRing",
    "ai_disclosure": "Unknown"
   },
   "minecraft": {
