@@ -10,3 +10,4 @@ default_url = "https://github.com/studkid/RiftArchipelago/releases/download/v{{v
 "0.16.0" = {}
 "0.17.0" = {}
 "0.18.0" = {}
+"2.2.0" = {}

@@ -7,3 +7,6 @@ default_url = "https://github.com/hasherwi/Archipelago-kirbyam/releases/download
 "0.5.0" = {}
 "0.5.1" = {}
 "0.6.0" = {}
+
+[releases]
+"1.0.1" = {min_ap_version = "0.6.8"}
