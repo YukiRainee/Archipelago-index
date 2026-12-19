@@ -372,7 +372,7 @@
   "blasphemous2": {
    "game": "Blasphemous 2",
    "stability": "Unstable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "None"
   },
   "blender": {
    "game": "Blender",
@@ -1791,11 +1791,6 @@
    "game": "Kirby Air Ride",
    "stability": "Unstable",
    "ai_disclosure": "Unknown"
-  },
-  "kirbyam": {
-   "game": "Kirby & The Amazing Mirror",
-   "stability": "Unstable",
-   "ai_disclosure": "Moderate"
   },
   "kon": {
    "game": "K-On! After School Live!!",
