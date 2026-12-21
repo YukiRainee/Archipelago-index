@@ -3227,13 +3227,6 @@
    "stability": "Stable",
    "ai_disclosure": "Consulted"
   },
-  "skul": {
-   "game": "Skul: The Hero Slayer",
-   "stability": "Stable",
-   "pr_status": "Not PRing",
-   "ai_disclosure": "Extensive",
-   "notes": "Feature complete and playable, no extra features are planned for now"
-  },
   "slay_the_princess": {
    "game": "Slay the Princess — The Pristine Cut",
    "stability": "Unstable",
