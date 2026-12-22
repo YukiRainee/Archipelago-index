@@ -16,6 +16,9 @@ Two passes over index/*.toml:
    don't carry the version) follow the newest release that ships the same .apworld
    file instead, take its version from the tag or the apworld, and pin its link.
 
+   A release is only taken once it has been out for HOLD_DAYS days (3 unless set), so a
+   bad or hijacked one has time to be noticed. Until then it is listed as held.
+
 2. Lock repair -- any listed version that has no hash in index.lock gets one.
    Covers entries added by hand and anything a sync left half-done.
 
@@ -24,8 +27,10 @@ it can't do safely is listed in the summary for a human.
 
 Usage:
     python autoupdate/check_updates.py [--dry-run] [--only NAME ...] [--include-prereleases]
+                                        [--hold-days N]
 
 Env:
+    HOLD_DAYS     days a release must have been out before it is added (default 3, 0 = no hold)
     GITHUB_TOKEN  strongly recommended (60 vs 1000 API requests/hour)
 Writes:
     update_summary.md   human-readable report (used for the Actions summary)
@@ -34,9 +39,12 @@ Writes:
 from __future__ import annotations
 
 import argparse
+import os
 import re
 import sys
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from urllib.parse import unquote
 
 import tomlkit
 
@@ -55,6 +63,19 @@ def releases_for(host: str, owner: str, repo: str, pages: int = 1) -> list:
     return _release_cache[key]
 
 
+def hold_message(rel, filename: str, hold_days: float) -> str | None:
+    """Why this file can't be taken yet, or None if it has been out long enough."""
+    if hold_days <= 0:
+        return None
+    since = rel.available_since(filename)
+    if since is None:
+        return "held: the host doesn't say when it was released"
+    ready = since + timedelta(days=hold_days)
+    if ready <= datetime.now(timezone.utc):
+        return None
+    return f"held until {ready:%Y-%m-%d %H:%M} UTC, released {since:%Y-%m-%d %H:%M}"
+
+
 def tag_regex(tag_template: str) -> re.Pattern | None:
     if tag_template.count("{{version}}") != 1:
         return None
@@ -63,7 +84,7 @@ def tag_regex(tag_template: str) -> re.Pattern | None:
 
 
 def check_entry(path: Path, lock: dict, args) -> tuple[str, str]:
-    """Returns (status, message). status in ADDED/WOULD-ADD/OK/SKIP/ERROR."""
+    """Returns (status, message). status in ADDED/WOULD-ADD/HELD/OK/SKIP/ERROR."""
     stem = path.stem
     doc = tomlkit.parse(path.read_text(encoding="utf-8"))
     if common.fully_disabled(doc):
@@ -105,11 +126,26 @@ def check_entry(path: Path, lock: dict, args) -> tuple[str, str]:
         pre = (rel.prerelease and flag_meaningful) or common.is_prerelease(v)
         if pre and not (args.include_prereleases or tracks_pre):
             continue
-        candidates.append((pv, v))
+        candidates.append((pv, v, rel))
     if not candidates:
         return "SKIP", f"no releases matched tag template '{m['tag']}'"
 
-    best_pv, best = max(candidates)
+    # Newest first. A release that is still held doesn't keep an older one that isn't from
+    # being added.
+    candidates.sort(key=lambda c: c[0], reverse=True)
+    held = None
+    for best_pv, best, rel in candidates:
+        if best in known or (current and best_pv <= common.parse_version(current)):
+            break
+        filename = unquote(str(default_url).replace("{{version}}", best).rsplit("/", 1)[-1])
+        reason = hold_message(rel, filename, args.hold_days)
+        if reason is None:
+            break
+        held = held or f"{best} (currently {current}) {reason}"
+    else:
+        return "HELD", held
+    if held and (best in known or (current and best_pv <= common.parse_version(current))):
+        return "HELD", held
     if best in known:
         return "OK", f"up to date ({best})"
     if current and best_pv <= common.parse_version(current):
@@ -188,6 +224,12 @@ def check_pinned(path: Path, doc, lock: dict, args) -> tuple[str, str]:
               if not (r.prerelease and flag_meaningful) or args.include_prereleases or tracks_pre]
     if not usable:
         return "OK", "only pre-releases are newer"
+    newest, newest_asset = usable[0]
+    if newest.assets[newest_asset] != current_url:
+        held = hold_message(newest, newest_asset, args.hold_days)
+        usable = [(r, n) for r, n in usable if hold_message(r, n, args.hold_days) is None]
+        if held and (not usable or usable[0][0].assets[usable[0][1]] == current_url):
+            return "HELD", f"{newest.tag} (currently {current}) {held}"
     rel, asset = usable[0]  # releases come newest first
     url = rel.assets[asset]
     same_link = url == current_url
@@ -224,6 +266,10 @@ def check_pinned(path: Path, doc, lock: dict, args) -> tuple[str, str]:
             return "ERROR", (f"file at the pinned link for {current} was replaced but still says "
                              f"{version} - the lobby will reject it until the author bumps the version")
         return "OK", f"newest release {rel.tag} is {version}, not newer than pinned {current}"
+
+    held = hold_message(rel, asset, args.hold_days)  # a file swapped behind the pinned link
+    if held:
+        return "HELD", f"{version} (currently {current}) from {rel.tag} {held}"
 
     if args.dry_run:
         return "WOULD-ADD", f"{version} (currently {current}) from {rel.tag}"
@@ -270,6 +316,8 @@ def main():
     ap.add_argument("--only", nargs="*", help="limit to these index file stems")
     ap.add_argument("--include-prereleases", action="store_true")
     ap.add_argument("--no-repair", action="store_true", help="skip the index.lock repair pass")
+    ap.add_argument("--hold-days", type=float, default=float(os.environ.get("HOLD_DAYS") or 3),
+                    help="only take releases that have been out this long (0 = no hold)")
     args = ap.parse_args()
 
     files = sorted(common.INDEX_DIR.glob("*.toml"))
@@ -300,6 +348,7 @@ def main():
 
     lines = ["# Apworld index update", ""]
     for status, title in (("ADDED", "New versions added"), ("WOULD-ADD", "Would add (dry run)"),
+                          ("HELD", "Held - too new, added once they have been out long enough"),
                           ("ERROR", "Errors - worth a look"), ("SKIP", "Skipped (need manual updates)")):
         items = rows.get(status, [])
         if not items:

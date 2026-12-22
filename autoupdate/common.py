@@ -14,6 +14,7 @@ import re
 import tomllib
 import zipfile
 from dataclasses import dataclass, field
+from datetime import datetime
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -96,6 +97,25 @@ class Release:
     prerelease: bool
     assets: dict[str, str] = field(default_factory=dict)  # filename -> download url
     name: str = ""
+    published: datetime | None = None
+    uploaded: dict[str, datetime | None] = field(default_factory=dict)  # filename -> last upload
+
+    def available_since(self, filename: str) -> datetime | None:
+        """When this file reached its current contents: the later of the release and the
+        file's last upload, so swapping a file in an old release doesn't look old. None if
+        the host doesn't say."""
+        uploaded = self.uploaded.get(filename)
+        if self.published is None or uploaded is None:
+            return None
+        return max(self.published, uploaded)
+
+
+def _parse_time(value) -> datetime | None:
+    try:
+        parsed = datetime.fromisoformat(value)
+    except (TypeError, ValueError):
+        return None
+    return parsed if parsed.tzinfo else None
 
 
 def _api_get(url: str, **kw) -> requests.Response:
@@ -130,8 +150,12 @@ def list_releases(host: str, owner: str, repo: str, pages: int = 1) -> list[Rele
             if rel.get("draft"):
                 continue
             assets = {a["name"]: a["browser_download_url"] for a in rel.get("assets", [])}
+            # GitHub says when an asset last changed, Gitea only when it was created (there,
+            # replacing a file creates a new one).
+            uploaded = {a["name"]: _parse_time(a.get("updated_at") or a.get("created_at"))
+                        for a in rel.get("assets", [])}
             out.append(Release(rel.get("tag_name", ""), bool(rel.get("prerelease")), assets,
-                               rel.get("name") or ""))
+                               rel.get("name") or "", _parse_time(rel.get("published_at")), uploaded))
         if len(batch) < params.get("per_page", params.get("limit")):
             break
     return out
