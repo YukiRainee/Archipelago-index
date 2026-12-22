@@ -175,7 +175,7 @@
   },
   "another_crab": {
    "game": "Another Crab's Treasure",
-   "stability": "Unstable",
+   "stability": "Stable",
    "ai_disclosure": "Minimal",
    "notes": "Relatively stable, but a VERY small few checks don't send, and it has a few bugs.\nVersion 0.4.x and older do not have AI usage."
   },
@@ -3499,7 +3499,7 @@
    "game": "Stick Ranger",
    "stability": "Stable",
    "pr_status": "In Review",
-   "ai_disclosure": "None",
+   "ai_disclosure": "Extensive",
    "notes": "Very playable!"
   },
   "streets_of_rage": {
@@ -4162,8 +4162,8 @@
   },
   "yohane_deepblue": {
    "game": "YOHANE THE PARHELION -BLAZE in the DEEPBLUE-",
-   "stability": "Unstable",
-   "ai_disclosure": "Unknown"
+   "stability": "Stable",
+   "ai_disclosure": "None"
   },
   "yoku": {
    "game": "Yoku's Island Express",
