@@ -616,8 +616,7 @@
   "civ_4": {
    "game": "Civilization IV",
    "stability": "Unstable",
-   "ai_disclosure": "Moderate",
-   "notes": "Victory does not require things logically yet"
+   "ai_disclosure": "Moderate"
   },
   "civ_6": {
    "game": "Civilization VI",
@@ -2683,11 +2682,6 @@
    "stability": "Unstable",
    "ai_disclosure": "Consulted"
   },
-  "piranesi": {
-   "game": "Piranesi Restoration Project (Luanti)",
-   "stability": "Stable",
-   "ai_disclosure": "Moderate"
-  },
   "pixeldraw": {
    "game": "PixelDraw",
    "stability": "Stable",
@@ -4028,8 +4022,8 @@
   },
   "wc3": {
    "game": "Warcraft 3",
-   "stability": "Unstable",
-   "ai_disclosure": "Unknown"
+   "stability": "Stable",
+   "ai_disclosure": "None"
   },
   "webfishing": {
    "game": "WEBFISHING",
