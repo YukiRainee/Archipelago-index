@@ -1,6 +1,6 @@
 # Notes for Claude
 
-This is YukiRainee's fork of ionium-ap/Archipelago-index. Fork-only tooling is in
+This is a fork of ionium-ap/Archipelago-index. Fork-only tooling is in
 `autoupdate/` (see `autoupdate/README.md`); don't edit upstream files except
 `index/*.toml`, `index.lock`, and `index_homepage` in `index.toml` (it points at
 this fork, and the sync workflow re-applies it).
@@ -16,3 +16,6 @@ asks to add or update it:
 
 Deps: `pip install tomlkit requests packaging`. Never hand-edit `index.lock`.
 Always go through the scripts so the sha256 is real.
+
+If `CLAUDE.local.md` exists, read it too. It holds private notes for one machine, git
+ignores it, and nothing in it belongs in a commit, an issue or a pull request.
