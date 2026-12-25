@@ -4,3 +4,4 @@ default_url = "https://github.com/Witchybun/FlipwitchAPClient/releases/download/
 
 [versions]
 "1.1.8" = {}
+"2.0.0" = {}
