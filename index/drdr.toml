@@ -5,3 +5,4 @@ default_url = "https://github.com/Str8UpWHITE64/DRAP/releases/download/{{version
 [versions]
 "1.1.1" = {}
 "2.0.1" = {}
+"2.0.2" = {}
