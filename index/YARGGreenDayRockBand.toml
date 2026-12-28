@@ -5,3 +5,4 @@ default_url = "https://github.com/GirlWithoutAFairy/YARGArchipelago-GH-and-RB-fo
 
 [versions]
 "26.10.3" = { url = "https://github.com/GirlWithoutAFairy/YARGArchipelago-GH-and-RB-forks/releases/download/26.10.03/YARGGreenDayRockBand.apworld" }
+"26.12.27" = {}

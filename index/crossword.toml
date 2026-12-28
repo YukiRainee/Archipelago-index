@@ -4,3 +4,4 @@ default_url = "https://github.com/jm771/apworld_crossword/releases/download/v{{v
 
 [versions]
 "0.1.6" = {}
+"0.2.0" = {}

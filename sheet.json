@@ -3454,7 +3454,7 @@
   "ssbb_sse": {
    "game": "Super Smash Bros. Brawl - The Subspace Emissary",
    "stability": "Unstable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "None"
   },
   "stacklands": {
    "game": "Stacklands",
@@ -3733,7 +3733,7 @@
   "tloz_ooa": {
    "game": "The Legend of Zelda: Oracle of Ages",
    "stability": "Unstable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "None"
   },
   "tloz_oos": {
    "game": "The Legend of Zelda: Oracle of Seasons",
