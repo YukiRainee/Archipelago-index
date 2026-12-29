@@ -297,7 +297,7 @@
   "balatro": {
    "game": "Balatro",
    "stability": "Stable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "None"
   },
   "banjo_tooie": {
    "game": "Banjo-Tooie",
@@ -644,7 +644,7 @@
   "cluster_truck": {
    "game": "ClusterTruck",
    "stability": "Stable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "Minimal"
   },
   "cnc_reloaded": {
    "game": "C&C Reloaded",
@@ -1530,7 +1530,7 @@
   "hammerwatch": {
    "game": "Hammerwatch",
    "stability": "Stable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "None"
   },
   "haste": {
    "game": "HASTE: Broken Worlds",
@@ -1585,7 +1585,7 @@
   "hkrr": {
    "game": "Hello Kitty: Roller Rescue",
    "stability": "Unstable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "None"
   },
   "holo8": {
    "game": "holo8",
@@ -1777,7 +1777,7 @@
   "khddd": {
    "game": "Kingdom Hearts Dream Drop Distance",
    "stability": "Unstable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "Minimal"
   },
   "khrecom": {
    "game": "Kingdom Hearts: RE Chain of Memories",
@@ -1789,7 +1789,7 @@
   "kirby_air_ride": {
    "game": "Kirby Air Ride",
    "stability": "Unstable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "Minimal"
   },
   "kon": {
    "game": "K-On! After School Live!!",
@@ -1827,12 +1827,12 @@
   "laika_aged_through_blood": {
    "game": "Laika: Aged Through Blood",
    "stability": "Unstable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "Minimal"
   },
   "lamulana2": {
    "game": "La-Mulana 2",
    "stability": "Unstable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "Extensive"
   },
   "landstalker": {
    "game": "Landstalker - The Treasures of King Nole",
@@ -1843,8 +1843,7 @@
   "layer8problem": {
    "game": "Layer8Problem",
    "stability": "Unstable",
-   "ai_disclosure": "Unknown",
-   "notes": "Only in German currently"
+   "ai_disclosure": "Moderate"
   },
   "legend_of_dragoon": {
    "game": "The Legend of Dragoon",
@@ -2254,18 +2253,21 @@
    "game": "Mega Man 2",
    "stability": "Stable",
    "pr_status": "Core",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "None",
+   "notes": "Shares a repo with other Mega Man games, be sure to download the correct one"
   },
   "mm3": {
    "game": "Mega Man 3",
    "stability": "Stable",
    "pr_status": "Core",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "None",
+   "notes": "Shares a repo with other Mega Man games, be sure to download the correct one"
   },
   "mm4": {
    "game": "Mega Man 4",
-   "stability": "Unstable",
-   "ai_disclosure": "None"
+   "stability": "Stable",
+   "ai_disclosure": "None",
+   "notes": "Shares a repo with other Mega Man games, be sure to download the correct one"
   },
   "mm7": {
    "game": "Mega Man 7",
@@ -4211,7 +4213,7 @@
   "zagdx": {
    "game": "Zelda's Adventure GDX",
    "stability": "Unstable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "Minimal"
   },
   "zelda2": {
    "game": "Zelda 2: The Adventure of Link",
