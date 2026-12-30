@@ -387,7 +387,7 @@
   "bloodstained_rotn": {
    "game": "Bloodstained: Ritual of the Night",
    "stability": "Unstable",
-   "ai_disclosure": "Moderate"
+   "ai_disclosure": "Extensive"
   },
   "bloonstd6": {
    "game": "Bloons Tower Defense 6",
@@ -1847,9 +1847,9 @@
   },
   "legend_of_dragoon": {
    "game": "The Legend of Dragoon",
-   "stability": "Unstable",
+   "stability": "Stable",
    "ai_disclosure": "None",
-   "notes": "Requires all four discs AND Severed Chains,"
+   "notes": "Uses Severed Chains 3.0. Requires all 4 discs."
   },
   "lego_batman_1": {
    "game": "LEGO Batman: The Video Game",
@@ -2733,11 +2733,11 @@
   },
   "poe": {
    "game": "Path of Exile",
-   "stability": "Stable",
+   "stability": "Unstable",
    "pr_status": "Not PRing",
    "after_dark": true,
-   "ai_disclosure": "Unknown",
-   "notes": "Use of the tracker is highly recommended."
+   "ai_disclosure": "Extensive",
+   "notes": "Use of the tracker is highly recommended.\nThere is a clipboard leak bug as of writing this note, see the discord thread for more details"
   },
   "pokemon_bw": {
    "game": "Pokémon Black and White",
@@ -4050,6 +4050,11 @@
   },
   "wikipelago": {
    "game": "Wikipelago",
+   "stability": "Unstable",
+   "ai_disclosure": "Extensive"
+  },
+  "wildfrost": {
+   "game": "Wildfrost (Fuko13)",
    "stability": "Unstable",
    "ai_disclosure": "Extensive"
   },
