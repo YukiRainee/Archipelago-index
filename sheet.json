@@ -1293,7 +1293,7 @@
   "ffps": {
    "game": "Freddy Fazbear's Pizzeria Simulator",
    "stability": "Unstable",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "None"
   },
   "ffta": {
    "game": "Final Fantasy Tactics Advance",
@@ -2128,7 +2128,7 @@
    "game": "Metroid Prime",
    "stability": "Stable",
    "pr_status": "In Review",
-   "ai_disclosure": "Unknown"
+   "ai_disclosure": "None"
   },
   "mgs": {
    "game": "Metal Gear Solid",
@@ -2441,7 +2441,7 @@
   },
   "nsmbds": {
    "game": "New Super Mario Bros DS",
-   "stability": "Unstable",
+   "stability": "Stable",
    "ai_disclosure": "Moderate",
    "notes": "Info Page"
   },
