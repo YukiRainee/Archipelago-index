@@ -4,3 +4,6 @@ default_url = "https://github.com/Bongo9911/HotLavaAPWorld/releases/download/{{v
 
 [versions]
 "0.1.0" = {}
+
+[releases]
+"0.2.0" = {min_ap_version = "0.6.8"}
