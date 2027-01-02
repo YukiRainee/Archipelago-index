@@ -7,3 +7,4 @@ default_url = "https://github.com/pkolb-dev/Archipelago/releases/download/{{vers
 
 [releases]
 "2.1.0" = {min_ap_version = "0.6.8"}
+"2.1.2" = {min_ap_version = "0.6.8"}
